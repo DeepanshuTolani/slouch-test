@@ -1,0 +1,114 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Slouching Detection Mind Map" id="slouching-map">
+    <mxGraphModel dx="1462" dy="813" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- Central Node -->
+        <mxCell id="2" value="SLOUCHING DETECTION SYSTEM" style="shape=ellipse;fillColor=#003366;fontColor=#ffffff;fontStyle=1;strokeColor=#001933;" vertex="1" parent="1">
+          <mxGeometry x="400" y="300" width="220" height="100" as="geometry"/>
+        </mxCell>
+
+        <!-- Project Overview -->
+        <mxCell id="3" value="Project Overview" style="shape=ellipse;fillColor=#99ccff;strokeColor=#003366;" vertex="1" parent="1">
+          <mxGeometry x="100" y="100" width="180" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="4" style="edgeStyle=elbowEdgeStyle;endArrow=blockThin;" edge="1" parent="1" source="2" target="3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="5" value="• Title: Real-Time Detection&#10;• Dataset: Kaggle&#10;• Goal: Posture Analytics" style="shape=rectangle;fillColor=#e6f2ff;strokeColor=#005580;" vertex="1" parent="1">
+          <mxGeometry x="50" y="50" width="220" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="6" style="edgeStyle=elbowEdgeStyle;endArrow=blockThin;" edge="1" parent="1" source="3" target="5">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Dataset -->
+        <mxCell id="7" value="Dataset & Features" style="shape=ellipse;fillColor=#99cc99;strokeColor=#006633;" vertex="1" parent="1">
+          <mxGeometry x="700" y="100" width="200" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="8" style="edgeStyle=elbowEdgeStyle;endArrow=blockThin;" edge="1" parent="1" source="2" target="7">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="9" value="• Session ID, Timestamp&#10;• Duration, Detections&#10;• Slouch Counts, Good Posture&#10;• Angles, Ratios" style="shape=rectangle;fillColor=#ebfaeb;strokeColor=#004d00;" vertex="1" parent="1">
+          <mxGeometry x="750" y="40" width="260" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="10" style="edgeStyle=elbowEdgeStyle;endArrow=blockThin;" edge="1" parent="1" source="7" target="9">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Statistical Analysis -->
+        <mxCell id="11" value="Statistical Analysis" style="shape=ellipse;fillColor=#ffcc99;strokeColor=#994d00;" vertex="1" parent="1">
+          <mxGeometry x="100" y="500" width="200" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="12" style="edgeStyle=elbowEdgeStyle;endArrow=blockThin;" edge="1" parent="1" source="2" target="11">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="13" value="• Mean, Median, Std Duration&#10;• Slouch vs Good Counts&#10;• Slouch % Variance&#10;• Correlation & Heatmap" style="shape=rectangle;fillColor=#fff2e6;strokeColor=#994d00;" vertex="1" parent="1">
+          <mxGeometry x="60" y="600" width="260" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="14" style="edgeStyle=elbowEdgeStyle;endArrow=blockThin;" edge="1" parent="1" source="11" target="13">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Visualizations -->
+        <mxCell id="15" value="Visualizations" style="shape=ellipse;fillColor=#ff9999;strokeColor=#990000;" vertex="1" parent="1">
+          <mxGeometry x="700" y="500" width="200" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="16" style="edgeStyle=elbowEdgeStyle;endArrow=blockThin;" edge="1" parent="1" source="2" target="15">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="17" value="• Histograms&#10;• Pie Chart&#10;• Bar Charts&#10;• Scatter Plot&#10;• Line Chart&#10;• Correlation Heatmap" style="shape=rectangle;fillColor=#ffe6e6;strokeColor=#800000;" vertex="1" parent="1">
+          <mxGeometry x="750" y="600" width="260" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="18" style="edgeStyle=elbowEdgeStyle;endArrow=blockThin;" edge="1" parent="1" source="15" target="17">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Key Findings -->
+        <mxCell id="19" value="Key Findings" style="shape=ellipse;fillColor=#ccccff;strokeColor=#000066;" vertex="1" parent="1">
+          <mxGeometry x="400" y="700" width="200" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="20" style="edgeStyle=elbowEdgeStyle;endArrow=blockThin;" edge="1" parent="1" source="2" target="19">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="21" value="• Avg Duration ~ Mean±Std&#10;• Avg Slouch ≈ XX %&#10;• More Good Posture events&#10;• Correlation: Duration vs Slouch" style="shape=rectangle;fillColor=#f2f2ff;strokeColor=#000066;" vertex="1" parent="1">
+          <mxGeometry x="350" y="800" width="280" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="22" style="edgeStyle=elbowEdgeStyle;endArrow=blockThin;" edge="1" parent="1" source="19" target="21">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Tools -->
+        <mxCell id="23" value="Tools & Libraries" style="shape=ellipse;fillColor=#ffff99;strokeColor=#666600;" vertex="1" parent="1">
+          <mxGeometry x="100" y="300" width="200" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="24" style="edgeStyle=elbowEdgeStyle;endArrow=blockThin;" edge="1" parent="1" source="2" target="23">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="25" value="• Pandas, NumPy&#10;• Matplotlib, Seaborn&#10;• scikit-learn&#10;• MediaPipe (Vision)" style="shape=rectangle;fillColor=#ffffe6;strokeColor=#666600;" vertex="1" parent="1">
+          <mxGeometry x="60" y="200" width="230" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="26" style="edgeStyle=elbowEdgeStyle;endArrow=blockThin;" edge="1" parent="1" source="23" target="25">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Future Work -->
+        <mxCell id="27" value="Future Enhancements" style="shape=ellipse;fillColor=#ffccff;strokeColor=#660066;" vertex="1" parent="1">
+          <mxGeometry x="700" y="300" width="220" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="28" style="edgeStyle=elbowEdgeStyle;endArrow=blockThin;" edge="1" parent="1" source="2" target="27">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="29" value="• Real-time alerts&#10;• Mobile/Desktop app&#10;• Advanced ML Models" style="shape=rectangle;fillColor=#ffe6ff;strokeColor=#660066;" vertex="1" parent="1">
+          <mxGeometry x="750" y="200" width="250" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="30" style="edgeStyle=elbowEdgeStyle;endArrow=blockThin;" edge="1" parent="1" source="27" target="29">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
